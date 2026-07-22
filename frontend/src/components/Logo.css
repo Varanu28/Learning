@@ -1,0 +1,48 @@
+.ordni-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1;
+}
+
+.ordni-logo-main {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--color-primary);
+  font-size: 1.8rem;
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.ordni-logo-script {
+  font-family: var(--font-script);
+  color: var(--color-gold);
+  font-size: 0.7em;
+  font-weight: 400;
+}
+
+.ordni-logo-sub {
+  font-family: var(--font-heading);
+  letter-spacing: 0.25em;
+  font-size: 0.62rem;
+  color: var(--color-primary);
+  margin-top: 2px;
+  text-transform: uppercase;
+}
+
+.ordni-logo-sm .ordni-logo-main {
+  font-size: 1.3rem;
+}
+
+.ordni-logo-sm .ordni-logo-sub {
+  font-size: 0.5rem;
+}
+
+.ordni-logo-lg .ordni-logo-main {
+  font-size: 2.6rem;
+}
+
+.ordni-logo-lg .ordni-logo-sub {
+  font-size: 0.85rem;
+}
