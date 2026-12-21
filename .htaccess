@@ -1,0 +1,7 @@
+Options -Indexes
+RedirectMatch 404 /\.git
+AddType image/webp .webp
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType image/webp "access plus 30 days"
+</IfModule>
